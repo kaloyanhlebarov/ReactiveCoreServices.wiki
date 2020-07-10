@@ -13,16 +13,23 @@ We have basic error handling for 404, missing resource and unavailability of thi
 
 On our frontend we have blade templates, html and bootstrap.
 
-The request
+## The request
 Content-Type: application/json
+
 Accept: application/json
+
 Authorization: Bearer token
 
-Endpoints
+## Endpoints
 Get all customers - GET: .../api/customers | Filters by 'name' and 'city' as GET params
+
 Get a customer - GET: .../api/customers/{id} | With country
+
 Register a customer - POST: .../api/customers | Req: 'email', 'password', 'name', 'city', 'address', 'country_name' | Opt: 'state', 'zip', 'phone', 'company_name'
+
 Edit a customer - PUT: .../api/customers/{id}
+
 Delete a customer - DELETE: .../api/customers/{id}
-Postman example request collection
+
+## Postman example request collection
 Get example request collection
