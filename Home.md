@@ -32,4 +32,4 @@ Edit a customer - PUT: .../api/customers/{id}
 Delete a customer - DELETE: .../api/customers/{id}
 
 ## Postman example request collection
-Get example request collection
+[Get example request collection](https://www.getpostman.com/collections/aaa0d74cfdf3d401f799)
