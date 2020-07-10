@@ -10,6 +10,7 @@ Example REST API with personal token authentication based on Laravel Sanctum - n
 5. Delete a customer by using "Soft Deletes".
 
 We have basic error handling for 404, missing resource and unavailability of third party resources.
+
 On our frontend we have blade templates, html and bootstrap.
 
 The request
